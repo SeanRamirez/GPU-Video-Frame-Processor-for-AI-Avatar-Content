@@ -1,0 +1,55 @@
+# Build directory
+build/
+cmake-build*/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# CUDA compiled files
+*.cubin
+*.ptx
+*.fatbin
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output
+*.log
+test_output/
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Large result files
+results/*.png
+results/*.csv
+results/*.txt
+!results/.gitkeep
+
+# Example videos (keep .gitkeep)
+examples/input/*
+!examples/input/.gitkeep
+examples/output/*
+!examples/output/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+*.tmp
